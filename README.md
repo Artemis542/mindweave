@@ -42,3 +42,7 @@ browser or device. Clearing site data can permanently erase notes.
 Source available for personal and educational noncommercial use under
 [LICENSE](LICENSE). See [brand rules](BRANDING.md) and [notices](NOTICE).
 This is not an OSI open-source license.
+
+## Documentation
+
+[Agent instructions](AGENTS.md) · [Project docs](docs/README.md) · [Roadmap](docs/ROADMAP.md) · [Handoff](docs/HANDOFF.md)
