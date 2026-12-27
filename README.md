@@ -1,6 +1,10 @@
 # MindWeave
 Every thought connected.
 
+**[Try MindWeave in your browser →](https://mindweave-artemis542.curlybison8.chatgpt.site/)**
+
+Explore 248 sample notes without signing in. Select a node and open its preview to edit a note. Changes stay in your browser.
+
 A French-language local notebook with an interactive 3D map. Version 0.1.0
 is a personal portfolio prototype. No subscription, account or API key.
 
